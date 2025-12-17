@@ -1,0 +1,6 @@
+body {
+    background-image: url('sekil.jpg');
+    background-size: cover;      /* ekranı tam doldurur */
+    background-position: center; /* şəkili mərkəzə yerləşdirir */
+    background-repeat: no-repeat; /* təkrar olmasın */
+}
